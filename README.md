@@ -11,16 +11,17 @@ Simple node app which connects to a Redis instance and automatically increments 
 ## Images:
 
 - Docker compose booting up the application
-  - ![alt text](image.png)
+
+![alt text](./assets/compose.png)
 
 - `docker images` output, showing less than 200MB for the application
 
-![alt text](image-1.png)
+![alt text](./assets/size.png)
 
 - Screenshot of the application running
 
-![alt text](image-2.png)
+![alt text](./assets/running%20app.png)
 
 - Video of the counter persisting after `docker compose down`
 
-![alt text](persistence.gif)
+![alt text](./assets/persistence.gif)
